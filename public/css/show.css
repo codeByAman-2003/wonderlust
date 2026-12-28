@@ -1,0 +1,140 @@
+
+
+
+body {
+    font-family: "Plus Jakarta Sans", sans-serif !important;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+
+.container-fluid {
+    padding-left: 3rem !important;
+    padding-right: 3rem !important;
+     flex: 1;
+}
+
+/* Navbar */
+
+.navbar{
+       background-color: white ;
+       /* height: 5rem; */
+}
+
+.fa-compass{
+     color: #fe424d;
+     font-size: 2rem;
+     }
+
+     .nav-link{
+        color: #222222 !important;
+     }
+
+
+     /* footer */
+
+.f-info{
+   background-color: #ededed;
+   height: 8rem;
+   display: flex;
+   flex-wrap: wrap;
+   justify-content: center;
+   align-items: space-evenly;
+}
+
+.f-info-links a{
+      text-decoration: none;
+      color: #222222;
+
+}
+
+.f-info-links a:hover{
+      text-decoration: underline;
+      color: #222222;     
+}
+
+
+.f-info-links , .f-info-socials{
+   width: 100%;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+
+.f-info-socials i{
+  font-size: 1.2rem;
+  margin-right: 1rem;
+}
+
+
+/* card  */
+
+.card{
+     margin-bottom: 2rem !important;
+     border: none !important;
+}
+
+
+.card-img-top{
+   border-radius: 1rem !important;
+   width: 100% !important;
+   object-fit: cover !important;
+}
+
+.card-body{
+   padding: 0 !important;
+}
+
+.card-text p{
+    font-weight: 400 !important;
+}
+
+/*  anchor tag */
+
+   .listing-link{
+      text-decoration: none !important;
+      color: #222222 !important;
+   }
+
+
+
+   .card-img-overlay{
+      opacity:0;
+      background-color: #ededed;
+   }
+
+   .card-img-overlay:hover{
+      opacity:.2;
+      background-color: #ededed;
+   }
+
+   
+   /* new list  */
+
+   .add-btn{
+      background-color: #fe424d !important;
+      border: none !important;
+   }
+
+   /* edit list */
+
+   .edit-btn{
+       background-color: #fe424d !important;
+      border: none !important;
+   }
+
+   /* Show Page */
+
+   .show-img{
+        height: 40vh !important;
+   }
+
+   .btns{
+      display:flex !important;
+   }
+
+   .show-card{
+      padding-left: 0 !important;
+      padding-right: 0 !important;
+   }
